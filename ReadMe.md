@@ -1,5 +1,13 @@
 # Projeto Integrador Desenvolvimento Móvel - Finansim
 
+>[!WARNING]
+> Esse projeto foi encerrado e não receberá mais nenhuma atualização.
+>
+> Não é mais possível criar uma build desse app e usar seu banco de dados original.
+>
+> Última atualização da documentação: 17/01/2025
+> Última atualização de dependências e Readme: 16/12/2026
+
 ## Objetivo da aplicação:
 
 Facilitar o controle de gastos e resultados de uma empresa, que irá cadastrar seus setores, registrar seus números e ver relatórios sobre o estado financeiro atual da empresa, com o foco em três categorias: Vendas, Compras e Pagamentos.
@@ -15,17 +23,6 @@ Facilitar o controle de gastos e resultados de uma empresa, que irá cadastrar s
 Aplicativo Expo React Native para a plataforma Android que usa JavaScript como sua linguagem principal e os serviços de banco de dados e autenticação do Firebase, podendo fazer operações de criação, leitura em tempo real, edição e exclusão de documentos no Firestore e criação, entrada e saída de usuários pela autenticação.
 
 Feito como projeto final do meu curso técnico de Informática para Internet no Senac em 2024, com partes da documentação não sendo relevantes fora desse contexto.
-
-Esse aplicativo está considerado completo para seu escopo atual, sem atualizações previstas após a 1.1.0, mas talvez eu retorne pra ele no futuro.
-
->[!IMPORTANT]
-> Não é possível rodar o app pela web, pois ele usa funções nativas do sistema, como a persistência de dados do React Native na inicialização do autenticador do Firebase e o componente Alert do React Native.
->
-> Esse aplicativo não funciona offline.
->
-> As dependências podem estar desatulizadas ou inseguras.
->
-> Última atualização da documentação: 17/01/2025
 
 ## Versão 1.0.0 (Apresentada no curso)
 
@@ -69,27 +66,6 @@ Indicadores de atividade para telas de cadastro e entrada de usuários e adiçã
 
 ## Protótipo no Figma
 [Figma](https://www.figma.com/design/s2pnA0seBIVWfZWlOaJChV/App-de-Finan%C3%A7as?node-id=0-1&t=19tIYorPdagTO9BV-1)
-
-<!-- ## Link de Download da Versão Preview
-Expirado
--->
-
-## Executando uma build de desenvolvimento
-
-1. Para clonar o repositório clique no botão ```fork``` ou ```code``` e siga as instruções na tela.
-
-2. Instale, caso já não tenha feito o [Node.js (LTS) ^20.18.0](https://nodejs.org/pt) que também inclui o npm (Node Package Manager).
-
-3. Apague o arquivo ```eas.json``` e o objeto ```"eas"``` dentro do objeto ```"extra"``` no arquivo ```app.json```. Eles fazem referência ao projeto em outra conta do Expo.
-
-4. Instale globalmente o [eas-cli](https://docs.expo.dev/get-started/set-up-your-environment/?platform=android&device=physical&mode=development-build) seguindo as instruções para fazer login ou criar uma conta no Expo Application Services, apenas configurando um projeto seu sem fazer uma build de Desenvolvimento ainda.
-
-5. Na pasta do projeto, utilize o comando ```npm install``` para instalar todas as dependências do projeto, que estão listadas no arquivo ```package.json```.
-
-6. Siga as instruções da [documentação do Expo](https://docs.expo.dev/get-started/set-up-your-environment/?platform=android&device=physical&mode=development-build) para configurar um ambiente de desenvolvimento Android.
-Você pode instalar a build em um dispositivo físico ou no emulador de dispositivo do Android Studio, o Virtual Device.
-
-7. Inicie um servidor de desenvolvimento para começar a rodar o projeto com ```npx expo start```
 
 ## License
     Finansim, Expo React Native app project using Firebase tools.

@@ -6,11 +6,6 @@
     "orientation": "portrait",
     "icon": "./src/assets/logo.png",
     "userInterfaceStyle": "light",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
     "ios": {
       "supportsTablet": true
     },
@@ -27,8 +22,11 @@
     },
     "extra": {
       "eas": {
-        "projectId": "fe022c8e-c800-4393-9c4a-36ae2fa1307c"
+        "projectId": ""
       }
-    }
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
   }
 }

@@ -10,12 +10,12 @@ import ReactNativeAsyncStorage from '@react-native-async-storage/async-storage';
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyBnvyntMWiNO-tLgQ11Uq47sh6n_i_yAdc",
-  authDomain: "sanallite-finansim.firebaseapp.com",
-  projectId: "sanallite-finansim",
-  storageBucket: "sanallite-finansim.appspot.com",
-  messagingSenderId: "477598190655",
-  appId: "1:477598190655:android:a31b98f2888917752bbc8a"
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: ""
 };
 
 // Iniciando o Firebase com a configuração acima.
