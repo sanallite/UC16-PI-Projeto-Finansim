@@ -3,9 +3,8 @@
 >[!WARNING]
 > Esse projeto foi encerrado e não receberá mais nenhuma atualização.
 >
-> Não é mais possível criar uma build desse app e usar seu banco de dados original.
->
 > Última atualização da documentação: 17/01/2025
+>
 > Última atualização de dependências e Readme: 16/12/2026
 
 ## Objetivo da aplicação:
